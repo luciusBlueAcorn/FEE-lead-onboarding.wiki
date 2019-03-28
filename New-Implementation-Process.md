@@ -30,19 +30,19 @@
  - discovery checklist
 
 ## Project Planning:
-  - presented to client as very rough plan
-  - includes rough guide of dependencies
-  - helps determine resource needs
+- presented to client as very rough plan
+- includes rough guide of dependencies
+- helps determine resource needs
 
 ## Dependencies Planning
-    - Detailed
-    - Ask PM about historical data
+- Detailed
+- Ask PM about historical data
 
 ## Release planning - taking dependencies into workable releases
-    - Balance between AE and FE
-    - Release no longer than 6 weeks
-    - Small releases
-    - Client introduces challenges at this point
+- Balance between AE and FE
+- Release no longer than 6 weeks
+- Small releases
+ - Client introduces challenges at this point
 
 ## USER EXPERIENCE
  - designs, branding, create use personas
@@ -63,12 +63,11 @@
 - Ends when client approves all designs
 
 ## DEVELOPMENT
- - 1. Requirements - goes on in parallel with UX
+ - Requirements - goes on in parallel with UX
  - ECS writes BRD, lead estimates
  - PM bundles requirements and estimates into Release Execution plan
    - write tech approach and estimate
  - PRs, manage sandboxes, guide devs, manage releases
-	- Philip, John, Jaime, Branden
   
 - Full Site Regression testing
     - Post releases
@@ -79,6 +78,6 @@
 - Clients engage in release level
 - Consultation and training with client
 
-  * plan full week of staging to production
+* plan full week of staging to production
 
 ## LAUNCH

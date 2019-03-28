@@ -1,6 +1,8 @@
 Welcome to the wonderful world of FEE Lead Onboarding!
 
-## STUFF TO KNOW
+Below is a working list of topics the principals at Blue Acorn have put together for lead training
+
+## GLOSSARY
 ### Repo Mgmt
 * performing a code review
 * initializing a project

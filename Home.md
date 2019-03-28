@@ -1,6 +1,6 @@
 Welcome to the wonderful world of FEE Lead Onboarding!
 
-## SUBJECTS PRINCIPLES HAVE DETERMINED WE SHOULD KNOW
+## STUFF TO KNOW
 ### Repo Mgmt
 * performing a code review
 * initializing a project
